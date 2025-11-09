@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TermoLib", "TermoLib\TermoLib.csproj", "{1CBE1273-F889-4780-ADAD-95283D35B2B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TermoTest", "TermoTest\TermoTest.csproj", "{8BE1ECBC-D1E2-4B34-9F33-1C9CCDA8E41A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TermoApp", "TermoApp\TermoApp.csproj", "{ECD45229-484F-4867-BE54-1CF365F0C226}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1CBE1273-F889-4780-ADAD-95283D35B2B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CBE1273-F889-4780-ADAD-95283D35B2B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CBE1273-F889-4780-ADAD-95283D35B2B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CBE1273-F889-4780-ADAD-95283D35B2B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8BE1ECBC-D1E2-4B34-9F33-1C9CCDA8E41A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BE1ECBC-D1E2-4B34-9F33-1C9CCDA8E41A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BE1ECBC-D1E2-4B34-9F33-1C9CCDA8E41A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BE1ECBC-D1E2-4B34-9F33-1C9CCDA8E41A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ECD45229-484F-4867-BE54-1CF365F0C226}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ECD45229-484F-4867-BE54-1CF365F0C226}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ECD45229-484F-4867-BE54-1CF365F0C226}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ECD45229-484F-4867-BE54-1CF365F0C226}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CC3AC29D-DF5B-431E-8689-49A58A35ED46}
+	EndGlobalSection
+EndGlobal
